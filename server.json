@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.fitnomobot/nutrition-diary",
+  "title": "FitNomoBot nutrition diary",
+  "description": "Food diary for agents: log meals, track calories and 26 nutrients against a daily target.",
+  "version": "1.0.0",
+  "websiteUrl": "https://fitnomobot.com",
+  "repository": { "url": "https://github.com/juuuk/fitnomobot-mcp", "source": "github" },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://fitnomobot.com/api/v1/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer token, created with one call: POST https://fitnomobot.com/api/v1/users",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
